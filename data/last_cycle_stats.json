@@ -1,8 +1,8 @@
 {
-  "cycle_started_ts": 1797748767.0031378,
-  "cycle_started_utc": "2026-12-20T06:39:27Z",
-  "elapsed_seconds": 100.03,
-  "subs_attempted": 18,
+  "cycle_started_ts": 1797771081.2901354,
+  "cycle_started_utc": "2026-12-20T12:51:21Z",
+  "elapsed_seconds": 96.04,
+  "subs_attempted": 17,
   "subs": [
     "ReferralsCity",
     "refferalsfordummies",
@@ -16,17 +16,16 @@
     "CryptoReferrals",
     "EarnMoneyHub",
     "easymoneyUSA",
-    "promocode",
-    "Referral",
-    "ReferralLink",
-    "ReferralLinksNation",
-    "ReferralTrains",
-    "signupsforpay"
+    "ReferalCodes",
+    "referralforpay",
+    "ReferralLinks4",
+    "ReferralNotReferal",
+    "sidehustle"
   ],
   "posts_seen": 0,
   "posts_kept": 0,
   "rate_limited_subs": 0,
-  "errored_subs": 18,
+  "errored_subs": 17,
   "error_samples": [
     "r/ReferralsCity HTTPError: HTTP Error 403: Blocked",
     "r/refferalsfordummies HTTPError: HTTP Error 403: Blocked",
