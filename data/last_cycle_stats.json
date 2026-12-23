@@ -1,6 +1,6 @@
 {
-  "cycle_started_ts": 1797988426.0824125,
-  "cycle_started_utc": "2026-12-23T01:13:46Z",
+  "cycle_started_ts": 1798010514.6409009,
+  "cycle_started_utc": "2026-12-23T07:21:54Z",
   "elapsed_seconds": 96.08,
   "subs_attempted": 17,
   "subs": [
@@ -16,11 +16,11 @@
     "CryptoReferrals",
     "EarnMoneyHub",
     "easymoneyUSA",
-    "PromoCodeShare",
-    "referralcodes",
-    "Referrallinks",
-    "ReferralLinksShare",
-    "Referring"
+    "ReferalCodes",
+    "referralforpay",
+    "ReferralLinks4",
+    "ReferralNotReferal",
+    "sidehustle"
   ],
   "posts_seen": 0,
   "posts_kept": 0,
